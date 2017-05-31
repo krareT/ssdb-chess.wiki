@@ -13,20 +13,12 @@ git submodule update --recursive
 ## 下载Terark相关库
 Download [dependencies package](https://github.com/Terark/terarkdb/wiki/Try-TerarkDB-With-Minimal-Effort#32-download-dependencies) and unzip it to `/path/to/ssdb-chess/terark-zip-rocksdb`
 
-## 修改脚本
-
-- 修改set-env.sh, 
- - 将 TERARK_HOME 替换为 $PREFIX/ssdb-chess/terark-zip-rocksdb
- - 参考 TerarkZipTable_localTempDir, 建立一个目录
-
-
 ## 编译RocksDB
 - 编译动态库 shared_lib
 ```bash
 cd ssdb-chess/rocksdb
 make shared_lib DEBUG_LEVEL=0
 ```
-
 
 ## 编译SSDB
 ```bash
