@@ -27,13 +27,13 @@ make
 ```
 ## 修改配置文件
 - 打开 ssdb/chess.conf, 修改 work_dir 和 pidfile 的路径
-- 建立一个临时文件夹（可以与work_dir同级）, 该文件夹用于存储Terark生成的临时文件。在ssdb-chess/start.sh里，相应的修改 TerarkZipTable_localTempDir 指向该临时文件夹
+
 
 ## 运行SSDB
 
 ```bash
 cd ssdb-chess
-mkdir temp
+mkdir temp # 只需第一次运行时执行
 ./start.sh
 
 ```
