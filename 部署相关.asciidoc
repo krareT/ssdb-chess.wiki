@@ -35,6 +35,8 @@ $ ./terark_start.sh
 
 本地服务器与用户服务器各有一套自己的 ```start.sh, set-env.sh, chess.conf```，为了区分，本地的都带了 ```terark``` 前缀。
 
+另外，/newssd1/zzz/ssdb-mod 里是原生的 chessdb，做 migration，correct 测试时，会用到。
+
 
 
 
