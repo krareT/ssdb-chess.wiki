@@ -1,0 +1,43 @@
+
+## 用户服务器
+
+登陆
+
+```
+# 进入 frontnode，有 nginx 部署
+$ ssh -i ~/.ssh/chesskey.pem root@112.73.74.24
+# 进入 chessdb 部署，位置是 /home/SSD/ssdb-chess
+$ ssh dbnode3
+```
+
+编译服务的流程
+
+```
+$ . set-env.sh
+$ make clean && make -j4
+```
+
+启动服务的流程
+
+```
+$ . set-env.sh
+$ ./start.sh
+```
+
+## 本地服务器
+
+部署位置在 ```/newssd1/zzz/ssdb-chess```, 运行方式
+
+```
+$ . terark-set-env.sh
+$ ./terark_start.sh
+```
+
+本地服务器与用户服务器各有一套自己的 ```start.sh, set-env.sh, chess.conf```，为了区分，本地的都带了 ```terark``` 前缀。
+
+
+
+
+
+
+
